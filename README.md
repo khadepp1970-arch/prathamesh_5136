@@ -16,7 +16,7 @@ I'm a data science professional passionate about:
 
 ## 📁 Projects Overview
 
-### 1. **Capstone Project** 
+### 1. **Capstone Project**
 - **File:** `capstone.pbix`
 - **Type:** Business Intelligence Dashboard
 - **Technologies:** Power BI, Data Modeling, ETL
@@ -114,12 +114,12 @@ I'm a data science professional passionate about:
 
 ## 🎓 Key Competencies Demonstrated
 
-✅ **Predictive Modeling** - Building accurate forecasting and classification models  
-✅ **Data Visualization** - Creating compelling, actionable dashboards  
-✅ **Statistical Analysis** - Rigorous hypothesis testing and inference  
-✅ **Business Intelligence** - Translating data into business value  
-✅ **Multi-domain Expertise** - Retail, Energy, Sports, Healthcare  
-✅ **Model Evaluation** - Performance metrics and validation techniques  
+✅ **Predictive Modeling** - Building accurate forecasting and classification models
+✅ **Data Visualization** - Creating compelling, actionable dashboards
+✅ **Statistical Analysis** - Rigorous hypothesis testing and inference
+✅ **Business Intelligence** - Translating data into business value
+✅ **Multi-domain Expertise** - Retail, Energy, Sports, Healthcare
+✅ **Model Evaluation** - Performance metrics and validation techniques
 
 ---
 
@@ -164,5 +164,5 @@ This repository contains educational and portfolio projects. Feel free to review
 
 ---
 
-**Last Updated:** August 2026  
+**Last Updated:** December 12, 2026
 **Status:** Active & Growing 📈
